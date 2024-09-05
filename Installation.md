@@ -15,3 +15,7 @@ require_once __DIR__ .'/vendor/autoload.php';
 // Initialize the builder
 new Builder;
 ```
+
+# Manual Installation
+
+Download the [lastast release](https://github.com/juniorenato/wp-builder/releases/lastest), and extract it to become your project root.

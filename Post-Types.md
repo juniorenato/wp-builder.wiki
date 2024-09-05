@@ -8,7 +8,7 @@ Knowing this, let's get started.
 use WPB\PostTypes\CustomPostType;
 
 // Create a custom post type
-(new CustomPostType)->register('company', 'company', 'companies');
+new CustomPostType('company', 'company', 'companies');
 ```
 
 ## Creating a new custom post type

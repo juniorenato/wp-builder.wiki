@@ -18,4 +18,4 @@ new Builder;
 
 # Manual Installation
 
-Download the [lastast release](https://github.com/juniorenato/wp-builder/releases/lastest), and extract it to become your project root.
+Download the [latest release](https://github.com/juniorenato/wp-builder/releases/latest), and extract it to become your project root.

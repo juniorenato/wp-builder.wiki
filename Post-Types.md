@@ -2,6 +2,8 @@ First of all, you need to know the [register_post_type](https://developer.wordpr
 
 Knowing this, let's get started.
 
+## Fast mode
+
 ```php
 use WPB\PostTypes\CustomPostType;
 

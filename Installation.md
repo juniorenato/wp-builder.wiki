@@ -1,4 +1,4 @@
-### Composer installation
+# Composer installation
 
 Open `Terminal` on (Linux or MAC) or `PowerShell` (on Windows) insite the theme our plugin path and run:
 

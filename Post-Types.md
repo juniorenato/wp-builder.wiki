@@ -2,6 +2,12 @@ First of all, you need to know the [register_post_type](https://developer.wordpr
 
 Knowing this, let's get started.
 
+# Creating a new custom post type
+
+For a basic configuration, you only need three fields `post_type_name`, `singular_name`, `plural_name`.
+
+Let's start with a post type called **Product** and the `post_type_name` called `cpt_product`:
+
 ## Fast mode
 
 ```php
@@ -11,12 +17,7 @@ use WPB\PostTypes\CustomPostType;
 new CustomPostType('company', 'company', 'companies');
 ```
 
-## Creating a new custom post type
-
-For a basic configuration, you only need three fields `post_type_name`, `singular_name`, `plural_name`.
-
-Let's start with a post type called **Product** and the `post_type_name` called `cpt_product`:
-
+## Detailed mode
 
 ```php
 use WPB\PostType\PostType;

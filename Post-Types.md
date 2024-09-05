@@ -34,17 +34,7 @@ $postType->setLabels('product', 'products');
 $postType->register();
 ```
 
-## Aditional helper methods
-
-The `CustomPostType` class has helper functions:
-
-```php
-// Change menu icon
-$postType->icon('dashicons-admin-links');
-
-// Set the menu position
-$postType->position(20);
-```
+# Edit Post Type
 
 ## Change default labels
 
@@ -79,4 +69,16 @@ $postType->addArgs($args);
 // Or for a unique change use two parameters (key and value):
 $postType->addArgs('show_in_rest', true);
 $postType->addArgs('rest_base', 'product');
+```
+
+# Aditional helper methods
+
+The `CustomPostType` class has helper methods:
+
+```php
+// Change menu icon
+$postType->icon('dashicons-admin-links');
+
+// Set the menu position
+$postType->position(20);
 ```

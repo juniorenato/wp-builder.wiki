@@ -1,5 +1,3 @@
-Version LOG
-
 The current version is: **v0.4.1**
 
 ### v0.4
